@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>『宝島』演奏参加のご案内・注意事項｜富山市消防音楽隊 記念演奏会</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy-dark: #071426;
+      --navy-main: #0d2240;
+      --navy-card: #122b50;
+      --gold-main: #d4af37;
+      --gold-light: #f0d784;
+      --text-light: #f8f9fa;
+      --text-muted: #cfd8e3;
+      --border-gold: rgba(212, 175, 55, 0.35);
+      --danger-bg: rgba(183, 28, 28, 0.18);
+      --danger-border: rgba(239, 83, 80, 0.55);
+    }
+
+    * {
+      box-sizing: border-box;
+      font-family: 'Noto Sans JP', -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Sans", sans-serif;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--navy-dark);
+      color: var(--text-light);
+      line-height: 1.75;
+    }
+
+    body {
+      background-image:
+        radial-gradient(circle at 50% 0%, rgba(212, 175, 55, 0.10), transparent 45%),
+        linear-gradient(180deg, #071426 0%, #0a1b33 100%);
+      min-height: 100vh;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 20px 16px 48px;
+    }
+
+    /* ヘッダー */
+    .hero-card {
+      background: linear-gradient(160deg, #0f284c 0%, #08182e 100%);
+      border: 1.5px solid var(--gold-main);
+      border-radius: 16px;
+      padding: 26px 20px;
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+      margin-bottom: 22px;
+    }
+
+    .hero-label {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      color: var(--navy-dark);
+      background: linear-gradient(90deg, var(--gold-main), var(--gold-light));
+      padding: 4px 14px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    .hero-title {
+      margin: 0 0 10px;
+      font-size: 1.5rem;
+      font-weight: 900;
+      color: var(--gold-light);
+      line-height: 1.4;
+    }
+
+    .hero-subtitle {
+      margin: 0;
+      font-size: 0.92rem;
+      color: var(--text-muted);
+    }
+
+    /* 各セクションカード */
+    .info-card {
+      background-color: var(--navy-card);
+      border: 1px solid var(--border-gold);
+      border-radius: 14px;
+      padding: 20px 18px;
+      margin-bottom: 16px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+    }
+
+    .card-title {
+      margin: 0 0 12px;
+      font-size: 1.12rem;
+      font-weight: 900;
+      color: var(--gold-light);
+      padding-bottom: 8px;
+      border-bottom: 1.5px solid var(--border-gold);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .info-list {
+      margin: 0;
+      padding-left: 1.2em;
+    }
+
+    .info-list li {
+      margin-bottom: 10px;
+      font-size: 0.95rem;
+      color: var(--text-light);
+    }
+
+    .info-list li:last-child {
+      margin-bottom: 0;
+    }
+
+    /* 注意・禁止ボックス */
+    .alert-box {
+      margin-top: 12px;
+      padding: 12px 14px;
+      border-radius: 10px;
+      background-color: var(--danger-bg);
+      border: 1px solid var(--danger-border);
+      font-size: 0.88rem;
+      color: #ffe5e5;
+    }
+
+    .alert-box strong {
+      color: #ff9e9e;
+    }
+
+    /* 補足ボックス */
+    .note-box {
+      margin-top: 12px;
+      padding: 12px 14px;
+      border-radius: 10px;
+      background-color: rgba(212, 175, 55, 0.10);
+      border: 1px dashed var(--gold-main);
+      font-size: 0.88rem;
+      color: var(--gold-light);
+    }
+
+    /* 仮テキスト用の目印（公開前に差し替えてください） */
+    .placeholder {
+      background: rgba(255, 235, 59, 0.18);
+      color: #fff59d;
+      padding: 1px 6px;
+      border-radius: 4px;
+      font-weight: 700;
+    }
+
+    .footer {
+      text-align: center;
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border-gold);
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    @media (max-width: 480px) {
+      .hero-title {
+        font-size: 1.32rem;
+      }
+      .info-card {
+        padding: 18px 15px;
+      }
+      .info-list li {
+        font-size: 0.92rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <!-- ヘッダー -->
+    <header class="hero-card">
+      <div class="hero-label">富山市消防音楽隊 45周年記念演奏会</div>
+      <h1 class="hero-title">『宝島』演奏参加のご案内・注意事項</h1>
+      <p class="hero-subtitle">
+        会場のみなさまと一緒に『宝島』を演奏する参加企画についてのご案内です。<br>
+        安全に楽しくご参加いただくため、事前にお読みください。
+      </p>
+    </header>
+
+    <!-- 1. 参加対象・楽器について -->
+    <section class="info-card">
+      <h2 class="card-title">🎺 参加対象・楽器について</h2>
+      <ul class="info-list">
+        <li>本公演をご鑑賞のお客様であれば、ご自身の楽器を持ち込んで『宝島』の演奏にご参加いただけます。</li>
+        <li><strong>電源を必要としない楽器</strong>であればご参加いただけます。</li>
+        <li>楽器をお持ちでない方も、<strong>手拍子やリズム参加</strong>などでお気軽にお楽しみいただけます。</li>
+      </ul>
+      <div class="alert-box">
+        <strong>【ご遠慮いただくもの】</strong><br>
+        大音量を発するもの、特殊機材、その他まわりのお客様の鑑賞や安全の妨げになる楽器・機材の持ち込みはご遠慮ください。
+      </div>
+    </section>
+
+    <!-- 2. 楽譜・譜面台について -->
+    <section class="info-card">
+      <h2 class="card-title">🎼 楽譜・譜面台について</h2>
+      <ul class="info-list">
+        <li>使用楽曲：<span class="placeholder">※申込フォーム記載の楽譜名（例：和泉宏隆 作曲／真島俊夫 編曲『宝島』）をここに入力</span></li>
+        <li><strong>楽譜の貸し出し・配布はございません。</strong>各自でご用意・ご持参ください。</li>
+        <li><strong>譜面台の貸し出しはございません。</strong>また、転倒や周囲の方・楽器への接触の恐れがあるため、<strong>譜面台のお持ち込みはご遠慮ください。</strong></li>
+      </ul>
+    </section>
+
+    <!-- 3. 楽器の置き場・管理について -->
+    <section class="info-card">
+      <h2 class="card-title">🧳 楽器の置き場・管理について</h2>
+      <ul class="info-list">
+        <li>客席通路や階段は<strong>緊急時の避難経路</strong>となります。楽器やケースで通路・階段を塞がないようご注意ください。</li>
+        <li>ご自身の席に持ち込めない大型楽器の一時置き場については、<span class="placeholder">※当日の設置場所（例：ロビー内指定スペース等）をここに入力</span>をご利用ください。</li>
+      </ul>
+      <div class="alert-box">
+        <strong>【免責事項】</strong><br>
+        会場内・楽器置き場・演奏中におけるお客様の楽器・ケース・手荷物の<strong>盗難・破損・紛失等につきましては、主催者側では一切の責任を負いかねます。</strong>各自での管理をお願いいたします。
+      </div>
+    </section>
+
+    <!-- 4. 準備のタイミング・移動と演奏場所 -->
+    <section class="info-card">
+      <h2 class="card-title">⏱ 準備のタイミング・移動と演奏場所</h2>
+      <ul class="info-list">
+        <li>他の演目の演奏中に楽器を組み立てたり音出しを行ったりすると、鑑賞中のお客様のご迷惑となります。<strong>直前の曲が終わってから、司会や指揮者の案内に従って落ち着いてご準備ください。</strong></li>
+        <li>演奏場所・移動経路：<span class="placeholder">※ステージ上／客席／指定エリアのどこで演奏するか、階段・通路の移動ルールをここに入力</span></li>
+      </ul>
+      <div class="note-box">
+        ※ ステージや客席階段周辺での移動時は、足元と周囲の楽器に十分お気をつけください。客席階段上での立ち止まり・演奏は大変危険ですのでおやめください。
+      </div>
+    </section>
+
+    <!-- 5. 撮影・記録・その他のお願い -->
+    <section class="info-card">
+      <h2 class="card-title">📷 撮影・記録・その他のお願い</h2>
+      <ul class="info-list">
+        <li>当日は、公式記録や各種メディアによる撮影・取材が行われる場合があります。</li>
+        <li>客席および演奏参加の様子が、広報物・ウェブサイト・SNS・新聞・テレビ等に掲載・放送される可能性がありますので、あらかじめご了承ください。</li>
+      </ul>
+    </section>
+
+    <footer class="footer">
+      富山市消防音楽隊 45周年記念演奏会 実行委員会
+    </footer>
+
+  </div>
+</body>
+</html>
