@@ -900,10 +900,6 @@
       grid.innerHTML = "";
       shortArea.style.display = 'block';
 
-      const maxCount = parseInt(res.count, 10) || 1;
-      grid.innerHTML = "";
-      shortArea.style.display = 'block';
-
       for (let i = 1; i <= maxCount; i++) {
         const btn = document.createElement('button');
         btn.className = 'btn-short';
